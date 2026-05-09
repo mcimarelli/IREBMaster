@@ -1,0 +1,21 @@
+{
+  "name": "IREB Master: Requirements Engineering Academy",
+  "short_name": "IREB Master",
+  "description": "An offline-first PWA for Product Owners and Project Managers to master IREB requirements engineering.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f5f4",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "https://picsum.photos/192/192?seed=ireb",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://picsum.photos/512/512?seed=ireb",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
